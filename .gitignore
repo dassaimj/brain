@@ -1,0 +1,23 @@
+# Obsidian: estado local que muda a cada uso
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# Segredos: nunca versionar
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Configuração local do Claude Code
+.claude/settings.local.json

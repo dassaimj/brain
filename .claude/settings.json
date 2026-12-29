@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(./C01 Claude/**)",
+      "Write(./C01 Claude/**)"
+    ],
+    "deny": [
+      "Edit(./A02 Literatura/**)",
+      "Write(./A02 Literatura/**)",
+      "Edit(./A03 Permanentes/**)",
+      "Write(./A03 Permanentes/**)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}
