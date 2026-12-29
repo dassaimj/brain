@@ -5,10 +5,26 @@
       "Write(./C01 Claude/**)"
     ],
     "deny": [
+      "Edit(./A00 Inbox/**)",
+      "Write(./A00 Inbox/**)",
+      "Edit(./A01 Processamento/**)",
+      "Write(./A01 Processamento/**)",
       "Edit(./A02 Literatura/**)",
       "Write(./A02 Literatura/**)",
       "Edit(./A03 Permanentes/**)",
       "Write(./A03 Permanentes/**)",
+      "Edit(./A04 Topicos/**)",
+      "Write(./A04 Topicos/**)",
+      "Edit(./A05 Daily Notes/**)",
+      "Write(./A05 Daily Notes/**)",
+      "Edit(./B01 Projetos/**)",
+      "Write(./B01 Projetos/**)",
+      "Edit(./B02 Areas/**)",
+      "Write(./B02 Areas/**)",
+      "Edit(./B03 Recursos/**)",
+      "Write(./B03 Recursos/**)",
+      "Edit(./B04 Arquivo/**)",
+      "Write(./B04 Arquivo/**)",
       "Read(./.env)",
       "Read(./.env.*)"
     ]

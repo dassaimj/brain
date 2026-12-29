@@ -3,6 +3,7 @@ autor: eu
 tipo: literatura
 criado: AAAA-MM-DD
 fonte: título, autor ou link
+registro:
 tags: []
 ---
 

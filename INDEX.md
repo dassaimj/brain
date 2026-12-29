@@ -34,6 +34,7 @@ Mapa das pastas. IAs: leiam o [AGENTS.md](AGENTS.md) antes de qualquer coisa.
 | `C01 Claude/06 Templates` | Modelos de nota e referências para a IA. |
 | `C01 Claude/07 Decisoes` | Decisões importantes e histórico. |
 | `C01 Claude/08 Briefings e Bases` | Briefings e bases de dados para consulta rápida. |
+| `C01 Claude/09 Registros` | Ideias, ditados, fichamentos e anotações de cursos registrados pela IA (material bruto). |
 
 ## Arquivos de instrução para IAs
 

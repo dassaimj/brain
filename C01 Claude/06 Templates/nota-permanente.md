@@ -2,6 +2,7 @@
 autor: eu
 tipo: permanente
 criado: AAAA-MM-DD
+registro:
 tags: []
 ---
 

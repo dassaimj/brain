@@ -13,7 +13,7 @@ A IA é a **bibliotecária**, nunca a autora. O dono pensa e escreve; a IA busca
 | Pasta | Quem escreve | O que a IA pode fazer |
 |---|---|---|
 | `A00 Inbox` a `A05 Daily Notes` | Só o dono | Ler e sugerir. **Nunca editar, mover ou apagar.** |
-| `B01 Projetos` a `B04 Arquivo` | O dono | Ler. Editar somente com pedido explícito, via branch e Pull Request. |
+| `B01 Projetos` a `B04 Arquivo` | O dono | Somente leitura. Se o dono pedir uma alteração, propor em branch e Pull Request (no Claude Code, o dono precisa antes liberar a pasta em `.claude/settings.json`). |
 | `C01 Claude` | A IA | **Autonomia total**: criar, editar, mover, organizar e apagar. |
 | Raiz (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github`, `.claude`) | O dono | Somente com pedido explícito. Exceção: `INDEX.md` pode ser atualizado pela IA quando ela cria ou move pastas e hubs em `C01 Claude`. |
 
@@ -42,7 +42,7 @@ A IA é a **bibliotecária**, nunca a autora. O dono pensa e escreve; a IA busca
 ```yaml
 ---
 autor: eu          # eu | ia
-tipo: permanente   # permanente | literatura | daily | projeto | log | output | decisao | briefing
+tipo: permanente   # permanente | literatura | daily | projeto | log | output | decisao | briefing | registro
 criado: AAAA-MM-DD
 tags: []
 ---
@@ -53,10 +53,19 @@ tags: []
 - Nomes de arquivo descritivos, que digam o assunto (`pesquisa-busca-de-conteudo.md`, não `nota 3.md`).
 - Notas escritas pela IA levam `autor: ia`. Isso permite filtrar e auditar o que é do dono e o que não é.
 
+## Registros (capturas pedidas pelo dono)
+
+O dono pode pedir à IA que **registre** ideias, ditados, fichamentos de livros e anotações de cursos. Esse material fica em `C01 Claude/09 Registros`, com `autor: ia`, `tipo: registro` e `status: bruto`. Os modelos estão em `C01 Claude/06 Templates/registro-*.md`.
+
+- Registre fielmente o que o dono disse, colou ou indicou. Não invente, não complete lacunas e não opine.
+- Se complementar um fichamento com conhecimento próprio, marque o trecho com `[IA]` e diga que não foi verificado. Nunca apresente isso como citação da fonte.
+- **Nunca mova nem copie um registro para `A00`–`A05` ou `B01`–`B04`.** O dono reescreve o conteúdo, com as próprias palavras, como nota nova. O passo a passo está em `C01 Claude/09 Registros/README.md`.
+- Um registro `bruto` é material de trabalho, não conhecimento do dono.
+
 ## Fluxo de uma sessão
 
 1. Ler este arquivo e o `INDEX.md`. Buscar antes de ler notas inteiras.
-2. Trabalhar. Saídas e planos vão em `C01 Claude/01 Outputs`.
+2. Trabalhar. Saídas e planos vão em `C01 Claude/01 Outputs`. Registros pedidos pelo dono vão em `C01 Claude/09 Registros`.
 3. Ao terminar uma sessão relevante, registrar um log em `C01 Claude/03 Logs e Memoria/AAAA-MM-DD-assunto.md` com: o que foi feito, decisões tomadas e pendências.
 4. Decisões importantes e duradouras vão também em `C01 Claude/07 Decisoes`.
 5. Atualizar o `INDEX.md` se uma pasta ou hub novo foi criado.
